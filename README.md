@@ -56,19 +56,38 @@ My focus is on turning raw data into meaningful insights and developing predicti
 ## 💼 Featured Projects
 
 ### 1. Customer Churn Prediction
+Machine Learning project to identify customers who may leave a business.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
 [View Project on GitHub](https://github.com/sharmahappy670-design/Customer-churn-Prediction-using-Machine-Learning)
 
 ### 2. Credit Default Risk Prediction
-Predicting credit default risk using Machine Learning.
+Machine Learning project to predict whether a customer may default on a credit payment.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
+[View Project on GitHub](https://github.com/sharmahappy670-design/credit-default-risk-prediction)
 
 ### 3. Housing Price Prediction
-End-to-end Machine Learning project for predicting housing prices.
+An end-to-end Machine Learning project that predicts house prices using housing features.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit
+
+[View Project on GitHub](https://github.com/sharmahappy670-design/end-to-end-housing-price-prediction)
 
 ### 4. IMDb Sentiment Analysis
-Analyzing movie reviews using Natural Language Processing.
+A Natural Language Processing project that analyzes movie reviews and classifies them as positive or negative.
 
+**Technologies:** Python, Pandas, NumPy, NLP, Scikit-learn
+
+[View Project on GitHub](https://github.com/sharmahappy670-design/IMDB-sentiment-analysis)
 ### 5. Face Mask Detection
-Image classification using Convolutional Neural Networks.
+A Deep Learning project that detects whether a person is wearing a face mask using image classification.
+
+**Technologies:** Python, TensorFlow, Keras, CNN, OpenCV
+
+[View Project on GitHub](https://github.com/sharmahappy670-design/Face-Mask-Detection-Using-CNN)
 
 [Explore My Projects](https://github.com/sharmahappy670-design?tab=repositories)
 
