@@ -56,7 +56,7 @@ My focus is on turning raw data into meaningful insights and developing predicti
 ## 💼 Featured Projects
 
 ### 1. Customer Churn Prediction
-Machine Learning project to identify customers who may leave a business.
+[View Project on GitHub](https://github.com/sharmahappy670-design/Customer-churn-Prediction-using-Machine-Learning)
 
 ### 2. Credit Default Risk Prediction
 Predicting credit default risk using Machine Learning.
